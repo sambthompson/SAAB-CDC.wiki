@@ -4,6 +4,7 @@ This document is a **DRAFT** guide to building and installing the BlueSaab modul
 * Background
 * Building
 * Using
+* Help
 
 See the Sidebar at right for topics.
 
