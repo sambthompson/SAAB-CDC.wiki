@@ -115,6 +115,7 @@ Now proceed to the [[next section|Configuration-and-code-upload#complete-the-set
    RN52 programming mode
    CMD
 1. Enter “D” command. This will list all the current RN52 settings. Verify that they are the same as you programmed earlier.
+1. It may be necessary to reboot the RN52 (R,1) before some of the settings will take effect.
 1. Close terminal connection.
 
 Your BlueSaab's RN52 module is now ready for CDC software upload.
