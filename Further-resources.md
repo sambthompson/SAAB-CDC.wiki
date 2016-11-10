@@ -17,11 +17,13 @@ Suppliers:
 
 Datasheets:
 * Atmel
- * ATMEGA328
+ * ATMEGA328P-15AZ
 * Microchip
  * RN52
- * MCP2515
+ * MCP2515-E/SO
 * FTDI
  * FT232RL
-**FIXME: Add CAN transceiver and power reg details.**
- 
+* Texas Instruments
+ * SN65HVD234DR
+* ON Semiconductor
+ * NCP1117ST33T3G 
