@@ -26,8 +26,8 @@ Aside from the main 12 pin connector that the CDC cable plugs into, there are mo
 * FTDI_BASICPTH (6 x 1 0.1" pitch header, bottom edge of board, no label, since v2): Alternative to Upload USB/on-board FTDI interface IC (bypasses FTDI chip and links directly to ATMEGA328);
 * UART (4 x 1 0.1" pitch header, below centre right of board, since v2): connection to serial interface between the ATMEGA328 and RN52 modules, for diagnostic/bypass purposes.
 * JP2 (5 x 2 0.1" pitch header, top right, v5.0): Optional amplifier module connector. Note that if the amplifier module is not fitted, the leftmost 4 pairs of pins must be jumpered to pass through the 2 lines x 2 channels of audio. However the right most pair is for amplifier power and ground. **DO NOT JUMPER THIS PAIR**.
-* AUDIO_JACK_SETH (3.5mm audio jack, below JP2, no label, since v2): Optional mic input intended for connecting an in-car microphone for cars with OnStar to the bluetooth connected phone, to use with voice controls (e.g. Siri). If your car doesn't have OnStar, you won't need this connector. *This jack is not currently operational, pending development of software support*.
-* FACT_RESET/RN52_RESET (2 x 1 0.1" pitch header, below center, v3.0 to 4.1, replaced by button at bottom of board in v5): Connected to the reset pin of the RN52 module (and the reset pin of ATMEGA328 from v5) **FIXME: When to use this?**
+* AUDIO_JACK_SETH (3.5mm audio jack, below JP2, no label, since v2): Optional mic input intended for connecting an in-car microphone for cars with OnStar to the bluetooth connected phone, to use with voice controls (e.g. Siri). If your car doesn't have OnStar, you won't need this connector. *This jack is not currently operational, pending development of software (and possibly more hardware) support*.
+* FACT_RESET/RN52_RESET (2 x 1 0.1" pitch header, below center, v3.0 to 4.1, replaced by button at bottom of board in v5): Connected to the reset pin of the RN52 module (and the reset pin of ATMEGA328 from v5): This is used to reset the RN52 to factory defaults, as a last resort. To reset the RN52, you have to hold the button down while powering the module (via any source, USB, FTDI, CDC connector) and hold it for 1 second, then release for 1 second, hold for 1 second, release.
 * DFU (switch, various places on the board depending on version, v3.0 to 4.1, replaced by diode in v5): to enable firmware update mode on the RN52 module.
 
 ### Bottom side:
@@ -43,6 +43,7 @@ From top to bottom, on the left hand side of the top of the board (from v2):
  1. Red and Blue flashing alternately: The BlueSaab is discoverable (i.e. ready for pairing);
  2. Red only flashing: The BlueSaab is connected to a paired device;
  3. Blue only flashing: The BlueSaab is connectable to an already paired device;
+ 4. Red and Blue flash together 3 times: The RN52 is in DFU mode (i.e. ready for firmware update);
 
 * **CAN1 (Red):** lit when the highest priority receive buffer on the MCP2515 is full; it will appear to glow faintly as the MCP2515 receives and filters the many messages on the I-Bus not intended for the BlueSaab;
 * **CAN2 (Red):** lit when the lowest priority receive buffer on the MCP2515 is full; most of the time, this LED will not light up;
