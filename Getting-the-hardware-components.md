@@ -20,6 +20,4 @@ This is a [Tyco (TE connectivity, was Amphenol) 12-P MINI-TIMER, P/N 827229-1](h
 
 *Note: guide prices quoted in USD, current as at November 2016.*
 
-If adding the amplifier board, there is a separate BoM for this; you can add it to your order to save postage.
-
-**FIXME: Add link to amp board announcment post.**
+If adding the amplifier board, there is a separate BoM for this; you can add it to your order to save postage. The Amplifier daughterboard is described in [this announcement topic on the forum](http://bluesaab-forum.2349123.n4.nabble.com/BlueSaab-Amp-pcb-tp737.html).
