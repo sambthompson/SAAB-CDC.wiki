@@ -1,6 +1,6 @@
 # Introduction
 
-This document is a **DRAFT** guide to building and installing the BlueSaab module. This guide covers:
+This wiki is a **DRAFT** guide to building, installing and using the BlueSaab module. This guide covers:
 * Background
 * Building
 * Using
