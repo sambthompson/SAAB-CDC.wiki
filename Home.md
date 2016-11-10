@@ -10,34 +10,32 @@ The information here is derived from posts on the [BlueSaab blog](http://bluesaa
 
 ## Background
 
-[[What is it?|#]]
+[[What is it?]]
 
-[[How does it work?|]]
+[[How does it work?]]
 
 ## Build/Installation
 
-[[What's the process?|#]]
+[[What's the build process?]]
 
-[[Prerequisites|#]]
+[[Prerequisites]]
 
-[[Getting the BlueSaab hardware components|#]]
+[[Getting the hardware components]]
 
-[[Building the module|#]]
+[[Soldering components to the board]]
 
-[[Programming|#]]
+[[Configuration and code upload]]
 
-[[Fitting the assembled board into the plastic box|#]]
+[[Fitting the assembled board into the plastic box]]
 
-[[Installing the BlueSaab in the car|#]]
+[[Installing the module in the car]]
 
-[[Pairing with your audio playing device|#]]
-
-[[Playing audio|#]]
+## [[Using the BlueSaab]]
 
 ## Help!
 
-[[Troubleshooting|#]]
+[[Troubleshooting]]
 
-[[Frequently Asked Questions|#]]
+[[Frequently Asked Questions]]
 
-[[Further resources|#]]
+[[Further resources]]
