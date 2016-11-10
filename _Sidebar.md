@@ -1,4 +1,4 @@
-BlueSaab Guide
+[[BlueSaab Guide|.]]
 
 # Background
 
