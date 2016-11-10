@@ -81,7 +81,7 @@ The [steps needed](http://bluesaab-forum.2349123.n4.nabble.com/How-to-RN52-progr
    > CMD
 1. Enter “SF,1” command. This will instruct the RN52 to reset to factory defaults.
 
-At this point, if the GPIO7 pin is grounded, you'll be able to skip the next section and proceed to the [[following section|#complete-the-settings]], since these are designed to reset the bit rate to 9600 after a factory reset to the default of 115200, but the grounded GPIO7 pin prevents this change. Otherwise proceed to the [[next section|reset-bit-rate-to-9600]] and follow all the remaining steps in order.
+At this point, if the GPIO7 pin is grounded, you'll be able to skip the next section and proceed to the [[following section|Configuration-and-code-upload#complete-the-settings]], since these are designed to reset the bit rate to 9600 after a factory reset to the default of 115200, but the grounded GPIO7 pin prevents this change. Otherwise proceed to the [[next section|Configuration-and-code-upload#reset-bit-rate-to-9600]] and follow all the remaining steps in order.
 
 ## Reset bit rate to 9600
 
@@ -97,7 +97,7 @@ At this point, if the GPIO7 pin is grounded, you'll be able to skip the next sec
    RN52 programming mode
    CMD
 
-Now proceed to the [[next section|#complete-the-settings]] to complete the settings.
+Now proceed to the [[next section|Configuration-and-code-upload#complete-the-settings]] to complete the settings.
 
 ## Complete the settings
 
