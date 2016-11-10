@@ -30,7 +30,7 @@ One of the following PC options:
 * A Mac with mac OS, with Xcode and the embedXcode plug-in installed (the Arduino IDE is an acceptable alternative, but not recommended)
 * A PC running Windows or Linux, with the Arduino IDE installed and a terminal program (FIXME: provide example)
 
-You'll need either an AVR-ISP programmer or another arduino board with USB interface to initially load the bootloader to the ATMEGA328P chip. You can use the Arduino IDE or AVRdude software with this. **FIXME: Are these the correct options for ISP programming?**
+You'll need either an AVR-ISP programmer or another arduino board with USB interface to initially load the bootloader to the ATMEGA328P chip. You can use the Arduino IDE or AVRdude software with this. An alternative to burning a bootloader is buying an ATMEGA328P-AU with a bootloader already installed. These are usually about double the cost of a blank 328 but may be worth the cost if you don't want to mess with burning the bootloader yourself.
 
 To check the components during the build, it's very useful to be able to review the Schematic. Seth has kindly provided a PDF version with the design files, so you only need a standard PDF reader to open these.
 
