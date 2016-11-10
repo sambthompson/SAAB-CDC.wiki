@@ -15,6 +15,10 @@ The BlueSaab is made from three major components (other than support/power):
 * A CAN-Bus interface IC (MCP2515) that is linked to car's I-Bus and sends and receives control messages to/from the car, such as button presses;
 * A microcontroller (ATMEGA328) that controls the RN52 module and translates between the I-Bus messages and the serial control interface on the RN52 module.
 
+## What about the amplifier module?
+
+**FIXME: Add more description of the Amplifier add on module.**
+
 ## What about all the connectors/switches/buttons?
 
 Aside from the main 12 pin connector that the CDC cable plugs into, there are more connectors and headers on the BlueSaab module, some of which are only required for initial programming or troubleshooting. *Note that not all connectors are on all versions; versions where the connectors were added are noted.*
