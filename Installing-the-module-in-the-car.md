@@ -1,0 +1,2 @@
+1. Plug the CDC connector into the BlueSaab module;
+2. Affix the module to a suitable mounting point. Self-adhesive hook-and-loop strips on the rear of the box should hold it to the luggage compartment lining carpet without issue. See [this topic](http://bluesaab-forum.2349123.n4.nabble.com/Show-your-saab-modules-tp341.html) for other mounting suggestions.
