@@ -1,6 +1,6 @@
 # Cars
 
-BlueSaab works with 1998-2005 Saab 9-3 and 9-5s that incorporate a CDC unit with a 12 pin connector [Insert image].
+BlueSaab works with 1998-2005 Saab 9-3 and 9-5s that incorporate a CDC unit with a 12 pin connector. **FIXME: Should add image of the 12P connector**.
 
 ## Some 9-5 models need an additional wiring harness
 
