@@ -71,6 +71,14 @@ The [steps needed](http://bluesaab-forum.2349123.n4.nabble.com/How-to-RN52-progr
 * you have a 4.1 or later board, this is already done; or
 * on earlier boards, this can be done by [bridging the GPIO7 pin to the ground pin next it with a blob of solder or the edge of another SMT component](http://bluesaab-forum.2349123.n4.nabble.com/How-to-RN52-programming-and-configuration-video-tp349p676.html);
 
+When entering commands, the characters you type will not be echoed back to you, but when you hit enter, unless otherwise noted in the instructions below, the RN52 will respond with one of the following strings and meanings:
+
+* ``AOK``: your command was accepted and was executed successfully;
+* ``ERR``: your command was accepted but was not executed;
+* ``?``: your command was not understood by the RN52.
+
+If you get a response back other than ``AOK``, you can try re-entering the command, to ensure it was correct. If it's still rejected, you can try returning to the beginning of the factory reset process, and see if that helps.
+
 ## Factory Reset
 
 1. Connect BlueSaab module to your computer using USB->FTDI cable or connect to UPLOAD socket.
@@ -128,6 +136,20 @@ Now proceed to the [[next section|Configuration-and-code-upload#complete-the-set
     ```
 
 1. Enter ``D`` command. This will list all the current RN52 settings. Verify that they are the same as you programmed earlier.
+
+    ```
+    *** Settings ***
+    BTA=00066652055C
+    BTName=<whatever>
+    Authen=2
+    COD=200420
+    DiscoveryMask=06
+    ConnectionMask=06
+    PinCod=1234
+    AudioRoute=00
+    ExtFeatures=84
+    ```
+
 1. Close terminal connection.
 
 Your BlueSaab's RN52 module is now ready for CDC software upload.
