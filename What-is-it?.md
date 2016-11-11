@@ -2,4 +2,6 @@ The BlueSaab is a small black box that replaces your Compact Disc Changer (CDC) 
 
 The black box unit is made up of a custom designed printed circuit board (PCB), various electronic components such as capacitors, resistors and integrated circuits (ICs), as well as a large 12-pin connector that the CDC plug on your car's wiring harness plugs into, all in a plastic box, with some screws and nuts.
 
+![BlueSaab v5.0 with the box lid off](http://bluesaab-forum.2349123.n4.nabble.com/file/n700/fullsizeoutput_33d.jpeg)
+
 Because it's a drop-in replacement for the CDC, BlueSaab can be fitted to cars without cutting the wiring harness or modifying the head unit. Note that you can't use the BlueSaab and the CDC together, since the BlueSaab pretends to be the CDC. The operation of the radio, tape and/or CD player in the head unit is unchanged.
