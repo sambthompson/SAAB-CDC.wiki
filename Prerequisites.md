@@ -25,6 +25,7 @@ You'll need the following tools to build/install BlueSaab:
 * If your holder doesn't have a magnifier, a headwear magnifier is recommended;
 * A 10x geologist's lens or jeweller's loupe to examine SMT components in detail. You'll need this unless you have extremely sharp eyesight to make out the polarity of the diodes (including LEDs);
 * A medium-small phillips/pozidrive screwdriver for the box and connector screws;
+* For testing continuity/shorts and also double checking component polarity prior to mounting, a multimeter is recommended.
 
 You'll also need a decent workbench or desk with good lighting for close work. A magnifier is recommended as the SMD components in this project are very small. 
 
