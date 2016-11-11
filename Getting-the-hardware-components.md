@@ -9,6 +9,8 @@ Version 5.0 of the main board provides for a 2x (+5dB) amplifier between the BT 
 
 A project Bill-of-Materials (BoM) for the main board is available from Mouser, but again, components can be sourced from anywhere. This BoM includes the plastic box and necessary screws and nuts to affix the CDC connector to the PCB and the PCB to the box, but not the CDC connector itself (Mouser does not sell this connector in single units or at a reasonable cost).
 
+If adding the amplifier board, there is a separate BoM for this; you can add it to your order to save postage. The Amplifier daughterboard is described in [this announcement topic on the forum](http://bluesaab-forum.2349123.n4.nabble.com/BlueSaab-Amp-pcb-tp737.html).
+
 ## The CDC Connector
 
 This is a [Tyco (TE connectivity, was Amphenol) 12-P MINI-TIMER, P/N 827229-1](http://www.te.com/usa-en/product-827229-1.html). To get it, you can:
@@ -19,5 +21,3 @@ This is a [Tyco (TE connectivity, was Amphenol) 12-P MINI-TIMER, P/N 827229-1](h
 * **$8.16 each, min 5 free shipping:** purchase via [Aliexpress](https://www.aliexpress.com/item/827229-1-car-seat-50011-12AW-12P-PCB-pin-connector-connector-plastic-shell-jacket/32391277297.html). Aliexpress has a reputation for being slow. Also note that the connectors from this source have slightly longer mounting lugs where they're attached with screws to the PCB. To preventing fouling the JP2 header, the right lug may need to be shortened to match the standard size. Based on this size difference, these connectors are not genuine but other than the fit issue (which is fixable) there are no reports of issues with these.
 
 *Note: guide prices quoted in USD, current as at November 2016.*
-
-If adding the amplifier board, there is a separate BoM for this; you can add it to your order to save postage. The Amplifier daughterboard is described in [this announcement topic on the forum](http://bluesaab-forum.2349123.n4.nabble.com/BlueSaab-Amp-pcb-tp737.html).
