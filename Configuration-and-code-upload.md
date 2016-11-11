@@ -77,9 +77,13 @@ The [steps needed](http://bluesaab-forum.2349123.n4.nabble.com/How-to-RN52-progr
 1. Open 'RN52-BT-PRG' code and make sure that BAUDRATE constant in 'RN52.h' file is set to 9600.
 1. Upload the code to BlueSaab module.
 1. Open Terminal app of your choice using baud rate @ 9600bps. You should see the following output:
-   > RN52 programming mode
-   > CMD
-1. Enter “SF,1” command. This will instruct the RN52 to reset to factory defaults.
+
+    ```
+    RN52 programming mode
+    CMD
+    ```
+
+1. Enter ``SF,1`` command. This will instruct the RN52 to reset to factory defaults.
 
 At this point, if the GPIO7 pin is grounded, you'll be able to skip the next section and proceed to the [[following section|Configuration-and-code-upload#complete-the-settings]], since these are designed to reset the bit rate to 9600 after a factory reset to the default of 115200, but the grounded GPIO7 pin prevents this change. Otherwise proceed to the [[next section|Configuration-and-code-upload#reset-bit-rate-to-9600]] and follow all the remaining steps in order.
 
@@ -89,33 +93,41 @@ At this point, if the GPIO7 pin is grounded, you'll be able to skip the next sec
 1. Edit 'RN52.h' file and change the constant BAUDRATE to 115200.
 1. Connect BlueSaab module back to the computer and upload the code.
 1. Open Terminal app of your choice and make sure that you now use baud rate @ 115200bps.
-1. Enter “SU,01” command. This will instruct RN52 to switch the comms to 9600bps.
+1. Enter ``SU,01`` command. This will instruct RN52 to switch the comms to 9600bps.
 1. Disconnect the module from your computer.
 1. Edit ‘RN52.h’ file and change the constant BAUDRATE to 9600.
 1. Connect BlueSaab module back to the computer and upload the code.
 1. Open Terminal app of your choice using baud rate @ 9600bps. You should see the following output:
-   RN52 programming mode
-   CMD
+
+    ```
+    RN52 programming mode
+    CMD
+    ```
 
 Now proceed to the [[next section|Configuration-and-code-upload#complete-the-settings]] to complete the settings.
 
 ## Complete the settings
 
-1. Enter “S-,<whatever>” command. This will set the modules ‘normalized’ name followed by last four symbols of the MAC address. This is not visible to the end user.
-1. Enter “SN,<whatever>” command. This will set the modules ‘broadcast’ name. This is what you will see in the Bluetooth settings of your audio source (phone, tablet, etc.).
-1. Enter “SC,200420” command. This will set ‘CoD’ (class of device) to “car audio”.
-1. Enter “SS,0F” command. This will set the volume gain on the module to max (value 15).
-1. Enter “S%,0084” command. This sets the following extended features to “ON”:
+1. If you skipped the reset section above, restart the RN52 module by entering ``R,1`` command. This will ensure the RN52 module is operating with the factory settings.
+1. Enter ``S-,<whatever>`` command. This will set the modules ‘normalized’ name to ``<whatever>-``, followed by last four symbols of the MAC address. This is not visible to the end user.
+1. Enter ``SN,<whatever>`` command. This will set the modules ‘broadcast’ name to ``<whatever>``. This is what you will see in the Bluetooth settings of your audio source (phone, tablet, etc.).
+1. Enter ``SC,200420`` command. This will set ‘CoD’ (class of device) to “car audio”.
+1. Enter ``SS,0F`` command. This will set the volume gain on the module to max (value 15).
+1. Enter ``S%,0084`` command. This sets the following extended features to “ON”:
  * Discoverable on startup
  * Disable system tones
-1. Enter “SD,06” command. Sets the discovery mask to A2DP and SPP protocols.
-1. Enter “SK,06” command. Sets the connection mask to A2DP and SPP protocols.
+1. Enter ``SD,06`` command. Sets the discovery mask to A2DP and SPP protocols.
+1. Enter ``SK,06`` command. Sets the connection mask to A2DP and SPP protocols.
+1. Reboot the module again with the ``R,1`` command.
 1. Disconnect the module from your computer.
 1. Connect BlueSaab module back to the computer and open Terminal app of your choice using baud rate @ 9600bps. You should see the following output:
-   RN52 programming mode
-   CMD
-1. Enter “D” command. This will list all the current RN52 settings. Verify that they are the same as you programmed earlier.
-1. It may be necessary to reboot the RN52 (R,1) before some of the settings will take effect.
+
+    ```
+    RN52 programming mode
+    CMD
+    ```
+
+1. Enter ``D`` command. This will list all the current RN52 settings. Verify that they are the same as you programmed earlier.
 1. Close terminal connection.
 
 Your BlueSaab's RN52 module is now ready for CDC software upload.
