@@ -49,4 +49,4 @@ This is a simple process of placing each header, socket or connector one at a ti
 
 # Visual inspection/hardware check
 
-To prevent damage to your computer, Ardiuno or AVR-ISP unit and most importantly your car's electronic systems, you should carefully inspect your assembled PCB on both sides for correctly placed components and solder bridges.
+To prevent damage to your computer, Ardiuno or AVR-ISP unit and most importantly your car's electronic systems, you should carefully inspect your assembled PCB on both sides for correctly placed components and solder bridges. Before plugging the module to any power source, USB cable or your car, you should also test for shorts between Vcc and Gnd pins on each of the headers and the 12P connector using an Ohmmeter/multimeter.
