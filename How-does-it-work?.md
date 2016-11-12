@@ -17,7 +17,13 @@ The BlueSaab is made from three major components (other than support/power):
 
 ## What about the amplifier module?
 
-**FIXME: Add more description of the Amplifier add on module.**
+The BlueSaab module as originally design sends audio signals to the IHU at a lower level than the CDC it replaces; because of this, there is a natural difference between the volume of the radio, for example, and the BlueSaab source, although this can be compensated for by increasing the output volume of your audio device (e.g. smart phone), or by increasing the head unit volume. However, as an option, a module based on the THS4522 balanced amplifier IC is available, and plugs into the JP2 header on the main BlueSaab PCB.
+
+![THS4522 amplifier fitted to BlueSaab](http://bluesaab-forum.2349123.n4.nabble.com/file/n737/IMG_0026_%28Edited%29.jpg)
+
+This replaces the 4 jumpers installed on this header if the amplifier module is not fitted.
+
+The default amplification is approximately 2x the volume, [estimated at approximately +5dB](http://bluesaab-forum.2349123.n4.nabble.com/BlueSaab-Amp-pcb-tp737p739.html), however by using other resistor values than 2k&Omega; for R5-R8.
 
 ## What about all the connectors/switches/buttons?
 
