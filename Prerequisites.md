@@ -60,3 +60,40 @@ The reflow technique for getting a lot of components quickly soldered is not tha
 ## Code development
 
 No actual coding experience or skills are needed to setup and use a BlueSaab. However, you will need basic PC skills such as the ability to download and install software applications and follow step by step instructions in order to use the development tools suggested to configure the module and upload the software. Some steps are not "point-and-click"; you'll have to do some typing at a command line.
+
+# Time and Money
+
+Depending on your skills and experience, expect to spend time as follows:
+
+1. Reading this guide before you start: 10 - 15 mins.
+1. Ordering parts: 10 - 15 mins.
+1. Checking part shipments received before starting build: 5 - 10 mins.
+1. Place components, solder paste and reflow soldering top side: 30 - 50 mins (add 30 - 45 minutes if you hand solder).
+1. Hand soldering bottom side: 20 - 30 mins.
+1. Inspect and test: 5 - 10 mins.
+1. ISP programming: 10 - 15 mins (includes assembly of Arduino programmer)
+1. RN52 configuration: 5 - 10 mins.
+1. SAAB-CDC code upload: 5 - 10 mins.
+1. Box hole cut and module assembly: 10 - 20 mins.
+1. Install in car: 10 - 45 mins (depends on harness location, existing CDC removal, etc).
+
+*Total:* 2 to 4.5 hours approx. Does not include waiting for the PCBs to be fabricated and shipped; expect more than 2 weeks for this. Does not include time to obtain tools or set up working area or install software.
+
+Costs to build the BlueSaab will vary depending on where components are sourced from vs. your location (affecting shipping costs), and the whether you need to purchase additional tools to complete the build. Also, given the minimum order quantities for PCBs and CDC connectors from some sources, your build costs per module will be lower if you elect to build more than one (e.g. if you have more than one Saab (yay!) or you're prepared to sell a module on the [Classifieds section of the forum](http://bluesaab-forum.2349123.n4.nabble.com/Classifieds-f571.html)).
+
+However, as a guide, if you propose to build one v5.0 module and ignoring shipping costs, your minimum spend in US dollars will be:
+* $29.75 for the PCB (you get three, shipping is free)
+* $56.30 for the components from Mouser (US shipping is at least $7.99, includes a few spare SMD components)
+* $18.99 for the CDC connector (from Connector People, you get two)
+
+**Total:** $105.04
+
+If you add the amp module:
+* $3.00 for the PCB (you get three, shipping is free)
+* $8.65 for the components from Mouser (shipping as above, but you could combine orders with main PCB parts for no extra shipping cost)
+
+**Total:** $11.65
+
+***Combined total:*** $116.69 + shipping.
+
+As a point of the comparison, the SaabAux CDConnect unit with bluetooth which is mostly equivalent in functionality (it has no mic input), but is fully assembled, CE and RoHS certified costs about USD $205.
