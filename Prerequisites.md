@@ -8,6 +8,10 @@ BlueSaab works with 1998-2002 Saab 9-3 (and 2003 9-3 Convertible) and 9-5s that 
 
 As noted by Karlis [on the forum](http://bluesaab-forum.2349123.n4.nabble.com/CD-changer-wiring-harness-td242.html), [Some models/years without a CDC factory fitted](https://www.genuinesaab.com/psi/files/9-5cd.htm) also need an additional wiring harness that connects to the car's main wiring harness and provides the 12 pin connector in the luggage compartment. Check the linked doc to verify whether this applies to your Saab and get the correct additional harness.
 
+## If Navigation is fitted
+
+There are some reports that 9-5s with Denso Navigation fitted work with BlueSaab. See [this forum topic](http://bluesaab-forum.2349123.n4.nabble.com/BlueSaab-Navigation-td784.html). However, based on [this forum post](http://bluesaab-forum.2349123.n4.nabble.com/Functions-currently-supported-by-the-software-tp123p735.html), it looks like Kenwood units (e.g. as fitted to '04 models) have different connections/protocols, and won't work.
+
 # Smartphone/Audio player
 
 To supply music or podcasts or whatever to the BlueSaab module, you need a device that supports Bluetooth and has audio/music playback support, *including support for playback over Bluetooth using the [A2DP profile](https://en.wikipedia.org/wiki/List_of_Bluetooth_profiles#Advanced_Audio_Distribution_Profile_.28A2DP.29)*. Apple iPhones and Android devices have been used successfully. Of course, you'll need some audio files on the device's storage to playback.
