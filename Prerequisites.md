@@ -1,6 +1,8 @@
 # Cars
 
-BlueSaab works with 1998-2002 Saab 9-3 (and 2003 9-3 Convertible) and 9-5s that incorporate a CDC unit with a 12 pin connector in the luggage compartment.
+BlueSaab works with:
+* 1998 - 2002 Saab 9-3s (and 2003 convertibles), referred to in some quarters as the OG9-3. 2003 and later 9-3 SS models (or 2004+ SS convertibles) are not supported;
+* 1998 - 2009 Saab 9-5s that incorporate a CDC unit with a 12 pin connector in the luggage compartment. Note that 2004 models fitted with Kenwood NAV head units are reported to have different connectors/protocols and will not work. 2005- models with Denso NAV head units should work.
 
 ![12P CDC connector](http://2.bp.blogspot.com/-zD26pJJNwyA/UGCq5iX9lhI/AAAAAAAAAGA/ItUmkpsoWhg/s400/CDC_Connector.jpg)
 
@@ -8,7 +10,7 @@ BlueSaab works with 1998-2002 Saab 9-3 (and 2003 9-3 Convertible) and 9-5s that 
 
 As noted by Karlis [on the forum](http://bluesaab-forum.2349123.n4.nabble.com/CD-changer-wiring-harness-td242.html), [Some models/years without a CDC factory fitted](https://www.genuinesaab.com/psi/files/9-5cd.htm) also need an additional wiring harness that connects to the car's main wiring harness and provides the 12 pin connector in the luggage compartment. Check the linked doc to verify whether this applies to your Saab and get the correct additional harness.
 
-## If Navigation is fitted
+## Navigation head unit support
 
 There are some reports that 9-5s with Denso Navigation fitted work with BlueSaab. See [this forum topic](http://bluesaab-forum.2349123.n4.nabble.com/BlueSaab-Navigation-td784.html). However, based on [this forum post](http://bluesaab-forum.2349123.n4.nabble.com/Functions-currently-supported-by-the-software-tp123p735.html), it looks like Kenwood units (e.g. as fitted to '04 models) have different connections/protocols, and won't work.
 
