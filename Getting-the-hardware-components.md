@@ -3,13 +3,13 @@ In order to get the latest, greatest board, refer to the [Hardware forum section
 # Printed Circuit Boards
 The schematics for the main PCB are available in Eagle format. These can be provided to PCB fabricators in order to produce boards. OSH Park has a prototyping service that produces boards 3 at a time.
 
-Version 5.0 of the main board provides for a 2x (+5dB) amplifier between the BT module and IHU. This is on a separate daughter board.
+Versions 5.0 and above of the main board provide for an amplifier between the BT module and IHU. This is on a separate shield.
 
 # Components/connectors
 
 A project Bill-of-Materials (BoM) for the main board is available from Mouser, but again, components can be sourced from anywhere. This BoM includes the plastic box and necessary screws and nuts to affix the CDC connector to the PCB and the PCB to the box, but not the CDC connector itself (Mouser does not sell this connector in single units or at a reasonable cost).
 
-If adding the amplifier board, there is a separate BoM for this; you can add it to your order to save postage. The Amplifier daughterboard is described in [this announcement topic on the forum](http://bluesaab-forum.2349123.n4.nabble.com/BlueSaab-Amp-pcb-tp737.html).
+If adding the amplifier shield, there is a separate BoM for this; you can add it to your order to save postage. The Amplifier shield is described in [this announcement topic on the forum](http://bluesaab-forum.2349123.n4.nabble.com/BlueSaab-Amp-pcb-tp737.html).
 
 ## The CDC Connector
 
