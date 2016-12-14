@@ -47,6 +47,10 @@ This uses the same technique as for hand soldering the top side of the board.
 
 This is a simple process of placing each header, socket or connector one at a time and soldering using wire solder. All through hole components are soldered to the bottom side of the PCB. Solder the 12P connector last, after attaching it with the specified screw/nut sets.
 
+# Amplifier shield (optional)
+
+Because of the small number of components, it's probably not worth the setup effort for reflow soldering the amp shield. Simply place and solder all the top side surface mount components, followed by bottom side SM components, then lastly the header connector (through hole). The same process and advice as outlined above for the main PCB applies to the shield.
+
 # Visual inspection/hardware check
 
-To prevent damage to your computer, Ardiuno or AVR-ISP unit and most importantly your car's electronic systems, you should carefully inspect your assembled PCB on both sides for correctly placed components and solder bridges. Before plugging the module to any power source, USB cable or your car, you should also test for shorts between Vcc and Gnd pins on each of the headers and the 12P connector using an Ohmmeter/multimeter.
+To prevent damage to your computer, Ardiuno or AVR-ISP unit and most importantly your car's electronic systems, you should carefully inspect your assembled PCB(s) on both sides for correctly placed components and solder bridges. Before plugging the module to any power source, USB cable or your car, you should also test for shorts between Vcc and Gnd pins on each of the headers and the 12P connector using an Ohmmeter/multimeter.
