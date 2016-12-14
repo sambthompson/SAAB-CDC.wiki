@@ -15,15 +15,17 @@ The BlueSaab is made from three major components (other than support/power):
 * A CAN-Bus interface IC (MCP2515) that is linked to car's I-Bus and sends and receives control messages to/from the car, such as button presses;
 * A microcontroller (ATMEGA328) that controls the RN52 module and translates between the I-Bus messages and the serial control interface on the RN52 module.
 
-## What about the amplifier module?
+## What about the amplifier shield?
 
-The BlueSaab module as originally design sends audio signals to the IHU at a lower level than the CDC it replaces; because of this, there is a natural difference between the volume of the radio, for example, and the BlueSaab source, although this can be compensated for by increasing the output volume of your audio device (e.g. smart phone), or by increasing the head unit volume. However, as an option, a module based on the THS4522 balanced amplifier IC is available, and plugs into the JP2 header on the main BlueSaab PCB.
+The BlueSaab module as originally designed sends audio signals to the IHU at a lower level than the CDC it replaces; because of this, there is a natural difference between the volume of the radio, for example, and the BlueSaab source, although this can be compensated for by increasing the output volume of your audio device (e.g. smart phone), or by increasing the head unit volume, or both. However, as an option, a shield based on the THS4522 balanced amplifier IC is available, and plugs into the JP2 header on the main BlueSaab PCB.
 
 ![THS4522 amplifier fitted to BlueSaab](http://bluesaab-forum.2349123.n4.nabble.com/file/n737/IMG_0026_%28Edited%29.jpg)
 
-This replaces the 4 jumpers installed on this header if the amplifier module is not fitted.
+This replaces the 4 jumpers installed on this header if the amplifier shield is not fitted.
 
-The default amplification is approximately 2x the volume, [estimated at approximately +5dB](http://bluesaab-forum.2349123.n4.nabble.com/BlueSaab-Amp-pcb-tp737p739.html), however by using other resistor values than 2k&Omega; for R5-R8.
+The default amplification is approximately 2x the volume, [estimated at approximately +5dB](http://bluesaab-forum.2349123.n4.nabble.com/BlueSaab-Amp-pcb-tp737p739.html), however by using other resistor values than 2k&Omega; for R5-R8, other gain amounts can be selected; each k&Omega; of additional resistance increases the gain factor by one.
+
+There is also a version of the shield (v1.2) available for retrofitting to BlueSaab modules earlier than v5.0, however this requires desoldering the CDC connector and making modifications to the pins. See [this forum topic](http://bluesaab-forum.2349123.n4.nabble.com/BlueSaab-Legacy-Amp-PCB-td785.html) for details
 
 ## What about all the connectors/switches/buttons?
 
@@ -35,7 +37,7 @@ Aside from the main 12 pin connector that the CDC cable plugs into, there are mo
 * UPLOAD (Mini USB-B socket, bottom left, since v4.1): Code upload/serial interface to ATMEGA328 (once bootloader installed). Also used to configure RN52 module via serial pass-through code;
 * FTDI_BASICPTH (6 x 1 0.1" pitch header, bottom edge of board, no label, since v2): Alternative to Upload USB/on-board FTDI interface IC (bypasses FTDI chip and links directly to ATMEGA328);
 * UART (4 x 1 0.1" pitch header, below centre right of board, since v2): connection to serial interface between the ATMEGA328 and RN52 modules, for diagnostic/bypass purposes.
-* JP2 (5 x 2 0.1" pitch header, top right, v5.0): Optional amplifier module connector. Note that if the amplifier module is not fitted, the leftmost 4 pairs of pins must be jumpered to pass through the 2 lines x 2 channels of audio. However the right most pair is for amplifier power and ground. **DO NOT JUMPER THIS PAIR**.
+* JP2 (5 x 2 0.1" pitch header, top right, v5.0): Optional amplifier shield connector. Note that if the amplifier shield is not fitted, the leftmost 4 pairs of pins must be jumpered to pass through the 2 lines x 2 channels of audio. However the right most pair is for amplifier power and ground. **DO NOT JUMPER THIS PAIR**.
 * AUDIO_JACK_SETH (3.5mm audio jack, below JP2, no label, since v2): Optional mic input intended for connecting an in-car microphone for cars with OnStar to the bluetooth connected phone, to use with voice controls (e.g. Siri). If your car doesn't have OnStar, you won't need this connector. *This jack is not currently operational, pending development of software (and possibly more hardware) support*.
 * FACT_RESET/RN52_RESET (2 x 1 0.1" pitch header, below center, v3.0 to 4.1, replaced by button at bottom of board in v5): Connected to the reset pin of the RN52 module (and the reset pin of ATMEGA328 from v5): This is used to reset the RN52 to factory defaults, as a last resort. To reset the RN52, you have to hold the button down while powering the module (via any source, USB, FTDI, CDC connector) and hold it for 1 second, then release for 1 second, hold for 1 second, release.
 * DFU (switch, various places on the board depending on version, v3.0 to 4.1, replaced by diode in v5): to enable firmware update mode on the RN52 module.
