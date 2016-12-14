@@ -70,6 +70,7 @@ Depending on your skills and experience, expect to spend time as follows:
 1. Checking part shipments received before starting build: 5 - 10 mins.
 1. Place components, solder paste and reflow soldering top side: 30 - 50 mins (add 30 - 45 minutes if you hand solder).
 1. Hand soldering bottom side: 20 - 30 mins.
+1. (optional) Hand soldering top and bottom side of the amp shield: 0 - 25 mins.
 1. Inspect and test: 5 - 10 mins.
 1. ISP programming: 10 - 15 mins (includes assembly of Arduino programmer)
 1. RN52 configuration: 5 - 10 mins.
@@ -77,7 +78,7 @@ Depending on your skills and experience, expect to spend time as follows:
 1. Box hole cut and module assembly: 10 - 20 mins.
 1. Install in car: 10 - 45 mins (depends on harness location, existing CDC removal, etc).
 
-*Total:* 2 to 4.5 hours approx. Does not include waiting for the PCBs to be fabricated and shipped; expect more than 2 weeks for this. Does not include time to obtain tools or set up working area or install software.
+*Total:* 2 to 5 hours approx. Does not include waiting for the PCBs to be fabricated and shipped; expect more than 2 weeks for this. Does not include time to obtain tools or set up working area or install software.
 
 Costs to build the BlueSaab will vary depending on where components are sourced from vs. your location (affecting shipping costs), and the whether you need to purchase additional tools to complete the build. Also, given the minimum order quantities for PCBs and CDC connectors from some sources, your build costs per module will be lower if you elect to build more than one (e.g. if you have more than one Saab (yay!) or you're prepared to sell a module on the [Classifieds section of the forum](http://bluesaab-forum.2349123.n4.nabble.com/Classifieds-f571.html)).
 
