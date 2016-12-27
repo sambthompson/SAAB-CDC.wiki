@@ -1,7 +1,7 @@
 Once your module board is assembled, but before you install it in your Saab, it needs to be configured and the software installed. There are three main steps:
 
 1. Install a bootloader to the ATMEGA328 via the ISP header. All surface mount units require this after the board is assembled, but the bootloader software is not specific to BlueSaab and is available with the suggested bootloader tools. This step should only need to be done once per assembled board;
-2. Configure the RN52 module with the correct settings, including Bluetooth profiles, discoverability, etc, via the UPLOAD socket or FTDI header. This uses a pass through program developed by Karlis to allow you to talk to the RN52 module from your computer's connection to the ATMEGA328. **FIXME: This step should only be required on initial assembly, but may also be needed if the RT52 module firmware is upgraded?**
+2. Configure the RN52 module with the correct settings, including Bluetooth profiles, discoverability, etc, via the UPLOAD socket or FTDI header. This uses a pass through program developed by Karlis to allow you to talk to the RN52 module from your computer's connection to the ATMEGA328. This should only be required once. A future release of the SAAB-CDC software will avoid the need for this step.
 3. Load the SAAB-CDC software to the ATMEGA328 via the UPLOAD socket or FTDI header. This also in Karlis' GitHub repository (or via .zip release on the forum). This step is needed on initial assembly, as well as when a new release is made available.
 
 Both the second and third steps rely on development tools such as Arduino IDE or Xcode to upload code to the Arduino via the UPLOAD USB socket. **FIXME: Need to explain these steps/tools in new section below**
