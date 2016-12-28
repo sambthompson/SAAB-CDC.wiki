@@ -21,6 +21,15 @@ Suppliers:
 * [Tyco (TE Connectivity)](http://www.te.com/usa-en/home.html)
     * [CDC Connector](http://www.te.com/usa-en/product-827229-1.html)
 
+Tools:
+* [Arduino IDE](https://www.arduino.cc/en/Main/Software)
+* [AVR Downloader/UploaDEr](http://savannah.nongnu.org/projects/avrdude); source only, but executables also shipped with the Arduino IDE if you have installed this.
+* [Xcode](https://developer.apple.com/xcode/) - Mac only, needs recent OS version and additional embedded dev template:
+    * [embedXcode](http://embedxcode.weebly.com/download.html) - Basic version only needed, not "+" version.
+
+* [Eagle Light](https://cadsoft.io/)
+* [KiCad](http://kicad-pcb.org/download/)
+
 Datasheets:
 * [Atmel](http://www.atmel.com/):
     * [ATMEGA328P-15AZ microcontroller](http://www.atmel.com/devices/atmega328p-automotive.aspx) - [PDF](http://www.atmel.com/Images/Atmel-7810-Automotive-Microcontrollers-ATmega328P_Datasheet.pdf)
