@@ -69,6 +69,7 @@ Select "AVR-ISP MkII"
 
 The [steps needed](http://bluesaab-forum.2349123.n4.nabble.com/How-to-RN52-programming-and-configuration-video-tp349.html) to correctly configure the RN52 module depend setting the communication speed between the ATMEGA328 and RN52 module to 9600 bits per second (BPS). This in turn can be forced by the hardware configuration of your board, in particular whether or not the GPIO7 pin on the module is tied to ground. If:
 * you have a 4.1 or later board, this is already done; or
+* you have a 3.3A board, this can be done by jumpering the 9600_EN pads on the bottom of the board. It's intended for a SMT link or 0&Omega; resistor, but a short length of wire or the edge of another SMT component will do; or
 * on earlier boards, this can be done by [bridging the GPIO7 pin to the ground pin next it with a blob of solder or the edge of another SMT component](http://bluesaab-forum.2349123.n4.nabble.com/How-to-RN52-programming-and-configuration-video-tp349p676.html);
 
 When entering commands, the characters you type will not be echoed back to you, but when you hit enter, unless otherwise noted in the instructions below, the RN52 will respond with one of the following strings and meanings:
